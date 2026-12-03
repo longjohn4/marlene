@@ -119,9 +119,9 @@ export default function LoveOnePager() {
   };
 
   const pet = {
-    name: "Don Camillo",
-    species: "Zwerghamster",
-    description: "Klein, süß und ein wichtiger Teil unserer kleinen Familie.",
+    name: "Mitch "Peppi" Peppone",
+    species: "Goldhamster",
+    description: "Groß, süß und hoffentlich noch länger bei uns.",
   };
 
   const together = useMemo(() => getDiffParts(relationshipStart), [tick]);
