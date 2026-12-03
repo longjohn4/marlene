@@ -119,7 +119,7 @@ export default function LoveOnePager() {
   };
 
   const pet = {
-    name: "Mitch "Peppi" Peppone",
+   name: 'Mitch "Peppi" Peppone',
     species: "Goldhamster",
     description: "Groß, süß und hoffentlich noch länger bei uns.",
   };
